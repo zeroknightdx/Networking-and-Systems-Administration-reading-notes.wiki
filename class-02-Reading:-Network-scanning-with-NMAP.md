@@ -10,18 +10,18 @@
 * TCP and UDP are both protocols of the Transport Layer in the OSI model. TCP is a connection-oriented protocol, while UDP is a connectionless protocol 
 1. List and describe the ports used for the following:
 
-Telnet: Telnet uses port 23 to establish a connection between two devices.
+* Telnet: Telnet uses port 23 to establish a connection between two devices.
 
-SSH: uses port 22 to establish a secure connection between two devices.
+* SSH: uses port 22 to establish a secure connection between two devices.
 
-DNS: uses port 53 to resolve domain names to IP addresses and vice versa.
+* DNS: uses port 53 to resolve domain names to IP addresses and vice versa.
 
-SMTP: uses port 25 to send email messages between servers.
+* SMTP: uses port 25 to send email messages between servers.
 
-HTTP: uses port 80 to transfer data between web servers and clients. 
+* HTTP: uses port 80 to transfer data between web servers and clients. 
 
-HTTPS: uses port 443 to transfer data between web servers and clients.
+* HTTPS: uses port 443 to transfer data between web servers and clients.
 
-RDP: uses port 3389 to establish a remote desktop connection between two devices. 
+* RDP: uses port 3389 to establish a remote desktop connection between two devices. 
 
-Ping: does not use any specific port number. Instead, it uses the Internet Control Message Protocol (ICMP)
+* Ping: does not use any specific port number. Instead, it uses the Internet Control Message Protocol (ICMP)
