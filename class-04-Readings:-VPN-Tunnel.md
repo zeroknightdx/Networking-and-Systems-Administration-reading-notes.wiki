@@ -12,4 +12,4 @@
 * Remote access VPNs: These are used by organizations to provide remote access to their private network.
 * Site-to-site VPNs: These are used by organizations with multiple offices or locations.
 
-rescore https://cybernews.com/what-is-vpn/types-of-vpn/ https://www.pcmag.com/how-to/what-is-a-vpn-and-why-you-need-one
+resource https://cybernews.com/what-is-vpn/types-of-vpn/ https://www.pcmag.com/how-to/what-is-a-vpn-and-why-you-need-one
