@@ -8,4 +8,4 @@
 * One disadvantage of using NAT is that it can cause issues with some applications that rely on IP addresses being unique and unmodified. This is because NAT modifies the IP header
 
 
-Resources [What layer of the OSI model does NAT work?](https://networkengineering.stackexchange.com/questions/3145/what-layer-of-the-osi-model-does-nat-work)
+Resources: [What layer of the OSI model does NAT work?](https://networkengineering.stackexchange.com/questions/3145/what-layer-of-the-osi-model-does-nat-work) [Verify and Troubleshoot Basic NAT Operations](https://www.cisco.com/c/en/us/support/docs/ip/network-address-translation-nat/8605-13.html)
