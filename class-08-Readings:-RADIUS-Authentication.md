@@ -8,8 +8,9 @@
 ![image](https://github.com/zeroknightdx/ops_301_reading_notes/assets/139007957/23f3f508-3f3e-4597-95df-e66b30b5bcb2)
 
 1. What are the benefits of using RADIUS for authentication and authorization?
-* 
+* It allows for unique credentials for each user, which lessens the threat of hackers infiltrating a network since there is no unified password shared among a number of people
 1. What is RADIUS and what does it stand for?
-* 
+* RADIUS stands for Remote Authentication Dial-In User Service.
 1. Research: What encryption algorithms does RADIUS use?
-* 
+* RADIUS only encrypts user passwords, and not other sensitive data such as usernames or access credentials
+resource [RADIUS Protocol] (https://www.geeksforgeeks.org/radius-protocol/#article-meta-div)
