@@ -25,6 +25,6 @@
 * used by cybersecurity professionals to trace connections, view the contents of suspect network transactions, identify bursts of network traffic, troubleshoot networks with connection and performance issues, and identify faulty network appliances that are dropping packets.
 * can also be used by attackers for more nefarious purposes such as packet interception, mapping the network and devices present to find potential targets, identifying specific retransmission issues, discovering login details for Telnet, and performing reconnaissance work 
 
-[What Is Wireshark and How Is It Used?] (https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
-[Network Problems? Troubleshoot with the OSI Model] (https://techgenix.com/network-troubleshooting-osi/)
+[What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
+[Network Problems? Troubleshoot with the OSI Model](https://techgenix.com/network-troubleshooting-osi/)
 [What is Wireshark ?why we use it?](https://medium.com/@Shiri1248/what-is-wireshark-why-we-use-it-25d3f53c5630)
